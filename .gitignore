@@ -1,0 +1,7 @@
+# raw data is downloaded by the notebook, so only the README is kept
+01_data/*
+!01_data/README.md
+.ipynb_checkpoints/
+.env
+.DS_Store
+__pycache__/
